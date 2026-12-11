@@ -82,4 +82,4 @@ duty_cycle_study.py   the engineering study
 
 ## About
 
-Mechanical engineer working in CFD, FEA, heat transfer and numerical simulation (Python, MATLAB). I take on thermal analysis projects. Contact: *add your Fiverr link here*.
+Mechanical engineer working in CFD, FEA, heat transfer and numerical simulation (Python, MATLAB). I take on thermal analysis projects. Contact: [Fiver Link](https://www.fiverr.com/sarmadbokhari)
