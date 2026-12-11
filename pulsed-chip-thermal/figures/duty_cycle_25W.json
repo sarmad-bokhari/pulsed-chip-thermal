@@ -1,0 +1,52 @@
+{
+  "power_W": 25.0,
+  "limit_C": 85.0,
+  "T_amb": 40.0,
+  "h": 25.0,
+  "tau_s": 145.8,
+  "T_continuous_C": 133.64,
+  "max_continuous_power_W": 12.01,
+  "average_power_rule_duty": 0.4806,
+  "cases": [
+    {
+      "period_s": 1,
+      "max_duty": 0.4673,
+      "max_on_time_s": 0.47
+    },
+    {
+      "period_s": 3,
+      "max_duty": 0.4524,
+      "max_on_time_s": 1.36
+    },
+    {
+      "period_s": 10,
+      "max_duty": 0.4324,
+      "max_on_time_s": 4.32
+    },
+    {
+      "period_s": 30,
+      "max_duty": 0.4075,
+      "max_on_time_s": 12.22
+    },
+    {
+      "period_s": 100,
+      "max_duty": 0.3423,
+      "max_on_time_s": 34.23
+    },
+    {
+      "period_s": 300,
+      "max_duty": 0.2224,
+      "max_on_time_s": 66.72
+    },
+    {
+      "period_s": 1000,
+      "max_duty": 0.0823,
+      "max_on_time_s": 82.28
+    },
+    {
+      "period_s": 3000,
+      "max_duty": 0.0273,
+      "max_on_time_s": 82.03
+    }
+  ]
+}
